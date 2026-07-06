@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لؤلؤة المخبز | حلويات فاخرة</title>
+    <!-- الروابط الخارجية -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav id="navbar">
+      <div class="nav-logo">لؤلؤة <span>المخبز</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#products">منتجاتنا</a></li>
+        <li><a href="#features">مميزاتنا</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-badge">🍞 مخبز فاخر منذ ١٩٩٥</div>
+        <h1 class="hero-title">حلاوة <em>أصيلة</em><br />من قلب المخبز</h1>
+        <p class="hero-sub">
+          نصنع لك أشهى الحلويات والمخبوزات يدوياً بأفخر المكونات الطبيعية،
+          لتجربة لا تُنسى في كل قضمة.
+        </p>
+        <div class="btn-wrap">
+          <a href="#products" class="btn btn-primary">اكتشف منتجاتنا</a>
+          <a href="#contact" class="btn btn-outline">تواصل معنا</a>
+        </div>
+      </div>
+      <div class="hero-scroll"><small>اسحب للأسفل</small><span></span></div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products">
+      <div class="section-header center reveal">
+        <span class="section-tag">منتجاتنا</span>
+        <h2 class="section-title">طيبات مخبز لؤلؤة</h2>
+        <p class="section-sub">
+          نقدم تشكيلة رائعة من المخبوزات الطازجة المحضرة يومياً بحب وعناية فائقة
+        </p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80"
+              alt="كرواسان"
+              loading="lazy"
+            />
+            <span class="card-badge">الأكثر طلباً</span>
+            <div class="card-overlay">
+              <a href="#contact" class="btn btn-primary">اطلب الآن</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">كرواسان الزبدة الفرنسي</h3>
+            <p class="card-desc">
+              كرواسان مقرمش من الخارج، طري الداخل، يُخبز طازجاً كل صباح بزبدة
+              فرنسية أصيلة.
+            </p>
+            <div class="card-price">١٢ ريال / قطعة</div>
+          </div>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=600&q=80"
+              alt="تارت"
+              loading="lazy"
+            />
+            <span class="card-badge">جديد</span>
+            <div class="card-overlay">
+              <a href="#contact" class="btn btn-primary">اطلب الآن</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">تارت الفواكه الطازجة</h3>
+            <p class="card-desc">
+              قاعدة مقرمشة بكريمة باتيسيير ناعمة مزينة بأطيب الفواكه الموسمية
+              الطازجة.
+            </p>
+            <div class="card-price">٢٨ ريال / قطعة</div>
+          </div>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80"
+              alt="كيك"
+              loading="lazy"
+            />
+            <span class="card-badge">مميز</span>
+            <div class="card-overlay">
+              <a href="#contact" class="btn btn-primary">اطلب الآن</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">كيك الشوكولاتة الفاخر</h3>
+            <p class="card-desc">
+              طبقات غنية من الكيك بشوكولاتة بلجيكية داكنة وكريمة ناعمة لكل
+              مناسبة خاصة.
+            </p>
+            <div class="card-price">٨٥ ريال / كيكة</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <div class="section-header center reveal">
+        <span class="section-tag">لماذا نحن؟</span>
+        <h2 class="section-title">ما يميزنا عن غيرنا</h2>
+        <p class="section-sub" >
+          نؤمن بأن كل قطعة تستحق أفضل مكوناتٍ وأكثرها طبيعية
+        </p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🌅</div>
+          <h3 class="feature-title">طازج كل يوم</h3>
+          <p class="feature-desc">
+            نخبز منتجاتنا صباح كل يوم من الصفر لضمان أعلى درجات الطراوة والنضارة
+            في كل قطعة.
+          </p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🌿</div>
+          <h3 class="feature-title">مكونات طبيعية ١٠٠٪</h3>
+          <p class="feature-desc">
+            نختار مكوناتنا بعناية فائقة؛ لا مواد حافظة ولا نكهات صناعية — فقط
+            طبيعة خالصة.
+          </p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🚀</div>
+          <h3 class="feature-title">توصيل سريع</h3>
+          <p class="feature-desc">
+            نوصل طلبك دافئاً إلى باب منزلك خلال ساعتين بأمان تام حتى تصلك بنفس
+            جودة المخبز.
+          </p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">👨‍🍳</div>
+          <h3 class="feature-title">صناعة يدوية</h3>
+          <p class="feature-desc">
+            يصنع كل منتج طهاة متخصصون بخبرة تمتد لأكثر من عشرين عاماً في فن
+            الحلويات والمخبوزات.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-header reveal">
+        <span class="section-tag">تواصل معنا</span>
+        <h2 class="section-title">نسعد بخدمتك دائماً</h2>
+        <p class="section-sub">
+          هل لديك استفسار أو طلب خاص؟ فريقنا جاهز للرد عليك في أقرب وقت.
+        </p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-info reveal">
+          <h3>معلومات التواصل</h3>
+          <p>
+            يسعدنا استقبال طلباتك وتقديم أفضل تجربة ممكنة. تواصل معنا عبر أي من
+            القنوات التالية:
+          </p>
+          <div class="contact-detail">
+            <div class="ico">📍</div>
+            <span>الرياض، حي النزهة، شارع الملك فهد</span>
+          </div>
+          <div class="contact-detail">
+            <div class="ico">📞</div>
+            <span>+966 50 000 0000</span>
+          </div>
+          <div class="contact-detail">
+            <div class="ico">✉️</div>
+            <span>hello@loulou-bakery.com</span>
+          </div>
+          <div class="contact-detail">
+            <div class="ico">⏰</div>
+            <span>السبت – الخميس: ٧ص – ١٠م</span>
+          </div>
+        </div>
+        <div class="contact-form reveal">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">الاسم الكامل</label>
+              <input type="text" id="name" placeholder="أحمد محمد" />
+            </div>
+            <div class="form-group">
+              <label for="phone">رقم الجوال</label>
+              <input type="tel" id="phone" placeholder="+966 5x xxx xxxx" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" placeholder="example@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="subject">نوع الطلب</label>
+            <select id="subject">
+              <option value="">— اختر نوع الطلب —</option>
+              <option>طلب منتج</option>
+              <option>طلب مناسبة خاصة</option>
+              <option>استفسار عن التوصيل</option>
+              <option>شكوى أو اقتراح</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">رسالتك</label>
+            <textarea id="message" placeholder="اكتب رسالتك هنا…"></textarea>
+          </div>
+          <button class="btn-submit" onclick="submitForm()">
+            إرسال الرسالة ✉️
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>
+        © 2025 <span>لؤلؤة المخبز</span> — جميع الحقوق محفوظة. صُنع بـ ❤️ لكل
+        محبي الحلويات
+      </p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت الخارجي -->
+    <script src="main.js"></script>
+  </body>
+</html>
